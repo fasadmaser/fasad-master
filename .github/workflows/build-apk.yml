@@ -21,11 +21,11 @@ jobs:
 
       - name: Prepare project
         run: |
-          mkdir -p app/src/main/assets
-          mkdir -p app/src/main/java
-          cp index.html app/src/main/assets/
-          cp AndroidManifest.xml app/src/main/
-          cp MainActivity.java app/src/main/java/
+          mkdir -p src/main/assets
+          mkdir -p src/main/java
+          cp index.html src/main/assets/
+          cp AndroidManifest.xml src/main/
+          cp MainActivity.java src/main/java/
 
       - name: Build APK
         run: gradle assembleDebug
