@@ -23,9 +23,11 @@ jobs:
         run: |
           mkdir -p src/main/assets
           mkdir -p src/main/java
+          mkdir -p src/main/res/drawable
           cp index.html src/main/assets/
           cp AndroidManifest.xml src/main/
           cp MainActivity.java src/main/java/
+          cp icon.png src/main/res/drawable/app_icon.png
 
       - name: Build APK
         run: gradle assembleDebug
